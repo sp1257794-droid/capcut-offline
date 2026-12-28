@@ -1,26 +1,20 @@
-# CapCut Offline (100% Free • No VPN)
+# CapCut Offline Studio (v4 All-in-One • Free • No VPN)
 
-Personal use ke liye ek **100% free, offline-first mobile video editor**. Koi external server, koi login, koi CDN, aur **India mein bina VPN** chalta hai.
+Personal use ke liye sabhi CapCut projects ko combine karke banaya gaya **100% free, zero-dependency, offline-first mobile PWA video editor**. Koi external server, koi login, koi watermark nahi — **India mein bina VPN** chalta hai.
 
-## Features
-- **Multi-Clip Timeline**: Multiple videos & photos phone gallery se add karo (`+ Clip`). Split, Duplicate, Move Left/Right, Delete, Trim Start, Duration, Speed (`0.25x–4x`), Flip H/V, Rotate 90°, Fill/Fit, aur **Blur BG (Reels style)**.
-- **23 Real-time Effects**: Glitch, RGB Split, VHS, Shake, Pulse, Zoom Blur, Mirror, 4-Split, Pixelate, Halftone, Neon, Old Film, Grain, Snow, Rain, Bokeh, Strobe, Vignette, CRT, Ripple, Duotone, Confetti (+ Intensity & Apply All).
-- **In / Out / Combo Animations** per clip.
-- **10 Filters + 4 Color Adjustments** (Bright, Contrast, Sat, Warm).
-- **Chroma Key (Green Screen)**: Background color hata kar apna color background lagao.
-- **9 Transitions** between clips (+ duration & Apply All).
-- **Timed Text & Stickers**: Drag on screen, styles (Stroke, Box, Neon, Gold, Retro), animations (Typewriter, Bounce, Pulse, Fade).
-- **Audio Track (`♪ Audio`)**: Apna MP3/WAV song/voiceover add karo, volume & offset control, clip mute/unmute.
-- **Offline Export**: Poori timeline (`480p / 720p / 1080p`) locally render karke download karta hai.
+## Combined Features (v4)
+- **Clean CapCut Mobile UI**: Pitch-black full-screen preview, fixed white center playhead timeline, filmstrip thumbnails, `FX`/`AN` clip badges, inline white `[⇆]` transition buttons, `‹` clip-selected edit dock, slide-up bottom sheets with `✓` Done.
+- **Multi-Clip Editing**: Import multiple videos/photos (`+`), **Split**, **Copy**, **Move L / Move R**, **Delete**, **Trim Start**, **Duration**, **Speed (`0.25x–4x`)**, **Reverse toggle**, **Timeline Zoom (`− / +`)**, **Mirror / Flip V / Rotate 90°**, **Fill / Fit**, **Blur BG (Reels style)**, **Undo**.
+- **4 Animated BG Scenes (`BG Scene`)**: Neon City, Sunset Wave, Cyber Grid, Aura Glow.
+- **42 Real-Time Video Effects** (with **Power + Speed + Apply All**): Trending, Glitch/VHS, Particles (inspired by MIT OpenReel presets), Light/Lens, Retro/Film.
+- **40 Clip Animations**: `IN (16)` • `OUT (12)` • `COMBO (12)` with Duration & Clear.
+- **20 Filters + 8 Manual Adjust Sliders**: Bright, Contrast, Saturation, Warmth, Hue, Soft Blur, Vignette, Fade (+ Reset).
+- **16 Transitions** (`Apply All` + Duration).
+- **Chroma Key (Green Screen)** with screen color picker, strength slider & background selector (`Dark`, `Sky Blue`, `Neon Pink`, `White`).
+- **Timed Text & Stickers**: **14 text animations**, **8 text styles**, inline **Start / End / Size** sliders, color picker, **28 stickers** with size control, direct drag on canvas.
+- **Audio Track (`♪ Audio`)**: MP3/WAV/M4A upload, volume, start offset, per-clip mute/unmute.
+- **Offline Export**: `480P / 720P / 1080P` full-timeline video export (with audio) + PNG frame snapshot.
 
-## Phone par Free mein kaise chalayein?
-
-### Option 1: Direct Offline (Zero Setup)
-1. Is folder ki `index.html` file apne phone mein copy karo.
-2. Phone ke Chrome/Edge mein open karo — **bina internet bhi chalega**!
-
-### Option 2: Phone par App ki tarah Install karo (Free Forever — GitHub Pages)
-1. Ye 4 files (`index.html`, `manifest.json`, `sw.js`, `icon.svg`) ek GitHub repo mein upload/push karo.
-2. Repo **Settings → Pages → Deploy from branch (main / root)** enable karo.
-3. Mile hue free link ko apne phone Chrome mein kholo aur **"⬇ Install" / "Add to Home Screen"** dabao.
-4. Uske baad **Airplane Mode / bina internet** bhi poora app chalega!
+## Live Link & Offline Install
+- **Testing / App Link:** https://sp1257794-droid.github.io/capcut-offline/
+- Phone Chrome mein link kholkar **"Install" / "Add to Home Screen"** dabao — ek baar load hone ke baad **Airplane Mode / bina internet** bhi poora editor chalega.
